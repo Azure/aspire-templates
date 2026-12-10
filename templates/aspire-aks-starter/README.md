@@ -31,12 +31,12 @@ disabled, the frontend uses in-process output caching and no Redis is provisione
 
 Use the released **Aspire 17 CLI** or newer. `aspire new` resolves one shared version
 for all Aspire packages using `Aspire.Hosting.AppHost` from the CLI-selected feeds
-and applicable NuGet configuration. The host metadata accepts `[17.0.0,)` with
-prereleases disabled, allowing newer stable releases. Use feeds that provide every
+and applicable NuGet configuration. The host metadata accepts `[17.0.1,)` with
+prereleases enabled, allowing newer stable and preview releases. Use feeds that provide every
 required Aspire package at the selected version; missing packages fail restore.
 
 `dotnet new` does not use this CLI resolver; its version-symbol defaults are the
-matching **17.0.0** packages, available on **nuget.org**. No staging or daily feed
+matching **17.0.1** packages, available on **nuget.org**. No staging or daily feed
 is required.
 The AppHost uses explicit `Aspire.Hosting.AppHost` and `Aspire.Hosting.Dotnet`
 references without the obsolete `Aspire.AppHost.Sdk`. AKS and subnet APIs remain

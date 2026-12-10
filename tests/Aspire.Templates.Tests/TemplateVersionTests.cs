@@ -18,14 +18,14 @@ public class TemplateVersionTests
         foreach (var template in TemplateRunTests.Templates())
         {
             var name = template.Data;
-            cases.Add(name, ["17.0.0", "17.1.0-preview.2", "17.1.0-preview.10"], "17.1.0-preview.10", false);
-            cases.Add(name, ["17.0.0", "17.0.1"], "17.0.1", false);
-            cases.Add(name, ["16.99.0", "17.0.0-preview.999", "17.0.0"], "17.0.0", false);
+            cases.Add(name, ["17.0.1", "17.1.0-preview.2", "17.1.0-preview.10"], "17.1.0-preview.10", false);
+            cases.Add(name, ["17.0.1", "17.0.2"], "17.0.2", false);
+            cases.Add(name, ["17.0.0", "17.0.1-preview.999", "17.0.1"], "17.0.1", false);
             cases.Add(name, ["17.1.0-preview.10", "17.1.0"], "17.1.0", false);
-            cases.Add(name, ["16.99.0", "17.0.0-preview.999"], null, false);
+            cases.Add(name, ["17.0.0", "17.0.1-preview.999"], null, false);
             if (name is "aspire-azure-starter" or "aspire-aks-starter")
             {
-                cases.Add(name, ["17.0.0", "17.1.0-preview.10"], "17.1.0-preview.10", true);
+                cases.Add(name, ["17.0.1", "17.1.0-preview.10"], "17.1.0-preview.10", true);
             }
         }
         return cases;
@@ -113,7 +113,7 @@ public class TemplateVersionTests
             {
                 Assert.NotEqual(0, result.ExitCode);
                 Assert.Contains("Aspire.Hosting.AppHost", result.Output);
-                Assert.Contains("[17.0.0, )", result.Output);
+                Assert.Contains("[17.0.1, )", result.Output);
                 Assert.False(Directory.Exists(projectDirectory));
                 return;
             }

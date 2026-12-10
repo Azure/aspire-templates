@@ -9,11 +9,11 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Aspire.Hosting.AppHost" Version="17.0.0" />
-    <PackageReference Include="Aspire.Hosting.Dotnet" Version="17.0.0" />
-    <PackageReference Include="Aspire.Hosting.Azure.AppContainers" Version="17.0.0" />
+    <PackageReference Include="Aspire.Hosting.AppHost" Version="17.0.1" />
+    <PackageReference Include="Aspire.Hosting.Dotnet" Version="17.0.1" />
+    <PackageReference Include="Aspire.Hosting.Azure.AppContainers" Version="17.0.1" />
   <!--#if (UseRedisCache) -->
-    <PackageReference Include="Aspire.Hosting.Azure.Redis" Version="17.0.0" />
+    <PackageReference Include="Aspire.Hosting.Azure.Redis" Version="17.0.1" />
   <!--#endif -->
   </ItemGroup>
 </Project>
